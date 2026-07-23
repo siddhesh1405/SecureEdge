@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,Training Time(s),Pred Time(s)
+Random Forest Classifier,0.9986,0.9986,0.9986,0.9986,6.1246,0.0802

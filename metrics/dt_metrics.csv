@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,Training Time(s),Pred Time(s)
+Decision Tree Classifier,0.9979,0.9979,0.9979,0.9979,2.2015,0.0185
